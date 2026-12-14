@@ -6,12 +6,10 @@ Windows 10/11, Oberfläche auf Deutsch. Keine Installation, keine Adminrechte.
 
 ## Starten
 
-1. Unter **Releases** die Datei `Program-Organizer-<Version>.exe` herunterladen.
-2. Doppelklick. Das war's. Python brauchst du dafür nicht.
+1. Unter **Releases** die Datei `Program-Organizer-<Version>.zip` herunterladen und entpacken.
+2. `Program-Organizer-<Version>.exe` doppelklicken. Das war's. Python brauchst du dafür nicht.
 
-Die EXE ist nicht signiert. Windows SmartScreen kann deshalb warnen ("Der Computer wurde durch Windows geschützt"). Dann auf "Weitere Informationen" und "Trotzdem ausführen". Wer lieber selbst prüft: Die Prüfsumme (SHA-256) steht bei jedem Release.
-
-Aus dem Quelltext: Python 3 installieren, dann `python organizer_gui.py`.
+Die EXE ist nicht signiert. Windows SmartScreen kann deshalb warnen ("Der Computer wurde durch Windows geschützt"). Dann auf "Weitere Informationen" und "Trotzdem ausführen". Du vertraust damit dem Konto dieses Projekts: Vergleiche die SHA-256-Prüfsumme der EXE (nicht der ZIP), sie steht bei jedem Release.
 
 ## So benutzt du es
 
@@ -28,13 +26,13 @@ Beim ersten Start steht "Trockenübung" an: Es wird nichts verändert, bis du "E
 - Dateien, die gerade ein Programm benutzt, blockieren die Vorschau. Das Programm beendet nie einen Prozess.
 - Bleibt die Quelle gesperrt, bleiben Quelle und Kopie erhalten.
 - Jeder Umzug schreibt ein Protokoll nach `%USERPROFILE%\.program-organizer\runs`. Daraus entstehen Verlauf, Zettel und Rückgängig.
-- Außer der Update-Anfrage an GitHub wird nichts gesendet. Der Fehlerbericht bleibt auf deinem Rechner und enthält keine Pfade.
+- Außer der Update-Anfrage an GitHub (nur wenn du sie einschaltest) wird nichts gesendet. Der Fehlerbericht bleibt auf deinem Rechner und enthält keine Pfade.
 
 ## Updates
 
-Das Programm fragt beim Start einmal bei GitHub, ob es eine neue Version gibt (abschaltbar), und zeigt dann nur einen Hinweis mit dem Link zur Release-Seite. Es lädt nichts herunter und installiert nichts selbst. Neue Versionen holst du dir von dort von Hand. Die SHA-256-Prüfsumme steht bei jedem Release; vergleiche sie vor dem ersten Start.
+Auf Wunsch fragt das Programm beim Start einmal bei GitHub, ob es eine neue Version gibt (Standard: aus; im Menü einschaltbar), und zeigt dann nur einen Hinweis mit dem Link zur Release-Seite. Es lädt nichts herunter und installiert nichts selbst. Neue Versionen holst du dir von dort von Hand. Die SHA-256-Prüfsumme der EXE steht bei jedem Release; vergleiche sie vor dem ersten Start.
 
-Gesendet wird nur diese Anfrage an GitHub, keine Pfade, Namen oder Rechnerdaten.
+Gesendet wird nur diese Anfrage an GitHub (und nur, wenn eingeschaltet), keine Pfade, Namen oder Rechnerdaten.
 
 ## Was noch nicht getestet ist
 
